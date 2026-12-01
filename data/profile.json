@@ -2,7 +2,7 @@
   "name": "Shakado",
   "photo": "assets/img/shakado.svg",
   "role": { "en": "Member of the Corvus Mind OSINT team", "fr": "Membre de l'équipe OSINT Corvus Mind" },
-  "bio": { "en": "Amateur OSINT analyst", "fr": "Analyste OSINT amateur" },
+  "bio": { "en": "OSINT analyst", "fr": "Analyste OSINT" },
   "socials": [],
   "badges": [
     {
